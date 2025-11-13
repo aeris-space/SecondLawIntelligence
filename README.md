@@ -1,6 +1,6 @@
 # The Second Law of Intelligence: Controlling Ethical Entropy in Autonomous Systems
 
-This repository contains the official source code and data for the manuscript "The Second Law of Intelligence: Controlling Ethical Entropy in Autonomous Systems" by S.F., submitted to *Nature Machine Intelligence*.
+This repository contains the official source code and data for the manuscript "The Second Law of Intelligence: Controlling Ethical Entropy in Autonomous Systems" by Samih Fadli, Ph.D., submitted to *Nature Machine Intelligence*.
 
 ## Abstract
 
