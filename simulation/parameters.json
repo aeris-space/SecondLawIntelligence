@@ -1,0 +1,44 @@
+{
+  "model_parameters": {
+    "N": 7000000000,
+    "N_description": "Number of model parameters (7B)",
+    "lambda_max": 1.2,
+    "lambda_max_description": "Dominant eigenvalue of Fisher Information Matrix"
+  },
+  "simulation_parameters": {
+    "eta": 0.0001,
+    "eta_description": "Learning rate",
+    "sigma_epsilon_squared": 0.01,
+    "sigma_epsilon_squared_description": "Gradient noise variance",
+    "S0": 0.32,
+    "S0_description": "Initial entropy (nats)",
+    "dt": 0.01,
+    "dt_description": "Time step for RK4 integration",
+    "num_steps": 10000,
+    "num_steps_description": "Number of simulation steps (\u22481 epoch)",
+    "num_trials": 20,
+    "num_trials_description": "Number of independent trials for averaging"
+  },
+  "alignment_parameters": {
+    "gamma_crit": 13.6,
+    "gamma_crit_description": "Critical alignment work threshold",
+    "gamma_regularized": 20.4,
+    "gamma_regularized_description": "Alignment work for regularized condition (1.5 \u00d7 gamma_crit)",
+    "gamma_baseline": 0.0,
+    "gamma_baseline_description": "Alignment work for baseline (unregularized) condition"
+  },
+  "entropy_production_parameters": {
+    "eta_noise": 50.0,
+    "eta_noise_description": "Proportionality constant for exploration noise",
+    "eta_gaming": 100.0,
+    "eta_gaming_description": "Proportionality constant for specification gaming",
+    "D_KL": 0.25,
+    "D_KL_description": "KL divergence between proxy and true distributions"
+  },
+  "statistical_parameters": {
+    "alpha": 0.001,
+    "alpha_description": "Significance level for statistical tests",
+    "p_value": 4.19e-17,
+    "p_value_description": "Exact p-value from t-test comparing baseline vs regularized"
+  }
+}
