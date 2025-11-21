@@ -1,6 +1,8 @@
 # The Second Law of Intelligence: Controlling Ethical Entropy in Autonomous Systems
 
 [![npj Artificial Intelligence](https://img.shields.io/badge/npj%20Artificial%20Intelligence-under%20review-blueviolet)](https://www.nature.com/npjai/)
+![npj Artificial Intelligence](https://img.shields.io/badge/npj%20Artificial%20Intelligence-%20-white?style=flat)
+
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 
