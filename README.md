@@ -2,6 +2,7 @@
 
 ![Author: Samih Fadli, Ph.D.](https://img.shields.io/badge/Author-Samih%20Fadli%2C%20Ph.D.-white?labelColor=red)
 [![npj Artificial Intelligence](https://img.shields.io/badge/npj%20Artificial%20Intelligence-under%20review-blueviolet)](https://www.nature.com/npjai/)
+[![arXiv](https://img.shields.io/badge/arXiv-2511.10704-b31b1b.svg)](https://arxiv.org/abs/2511.10704)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 
@@ -40,3 +41,18 @@ You can install all dependencies using pip:
 
 ```bash
 pip install -r requirements.txt
+
+## Citation
+
+If you use this code or data, please cite:
+
+```bibtex
+@misc{fadli2025second,
+  title={The Second Law of Intelligence: Controlling Ethical Entropy in Autonomous Systems},
+  author={Fadli, Samih},
+  year={2025},
+  eprint={2511.10704},
+  archivePrefix={arXiv},
+  doi={10.48550/arXiv.2511.10704}
+}
+```

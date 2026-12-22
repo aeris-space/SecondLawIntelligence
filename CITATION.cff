@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "The Second Law of Intelligence: Controlling Ethical Entropy in Autonomous Systems"
+type: software
+authors:
+  - family-names: "Fadli"
+    given-names: "Samih"
+    orcid: "https://orcid.org/0000-0003-3197-6201"
+    affiliation: "Aeris Space Laboratory; Capitol Technology University"
+    email: "sam.fadli@aeris.space"
+repository-code: "https://github.com/aeris-space/SecondLawIntelligence"
+license: MIT
+date-released: 2025-11-13
+keywords:
+  - ethical entropy
+  - AI alignment
+  - value drift
+  - second law of intelligence
+  - thermodynamic control
+  - AI safety
+identifiers:
+  - type: doi
+    value: 10.48550/arXiv.2511.10704
+    description: "arXiv preprint"
+preferred-citation:
+  type: article
+  title: "The Second Law of Intelligence: Controlling Ethical Entropy in Autonomous Systems"
+  authors:
+    - family-names: "Fadli"
+      given-names: "Samih"
+  year: 2025
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2511.10704"
+  doi: 10.48550/arXiv.2511.10704
+  identifiers:
+    - type: other
+      value: "arXiv:2511.10704 [cs.AI]"
